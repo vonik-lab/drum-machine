@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drum Machine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="machine">
+    <header>
+      <div class="brand">🥁 <span>Drum</span> Machine</div>
+      <div class="display mono" id="display">READY</div>
+    </header>
+
+    <section class="pads" id="pads" aria-label="Drum pads"></section>
+
+    <section class="controls">
+      <button class="btn primary" id="playBtn">▶ Play</button>
+      <label class="mono">BPM <input type="range" id="bpm" min="60" max="180" value="100"><output id="bpmOut">100</output></label>
+      <label class="mono">VOL <input type="range" id="vol" min="0" max="100" value="80"></label>
+      <select id="preset" aria-label="Pattern preset">
+        <option value="">Load preset…</option>
+        <option value="rock">Rock</option>
+        <option value="hiphop">Hip-hop</option>
+        <option value="afro">Afrobeat</option>
+        <option value="house">House</option>
+      </select>
+      <button class="btn" id="clearBtn">Clear</button>
+    </section>
+
+    <section class="sequencer" id="seq" aria-label="Step sequencer"></section>
+
+    <p class="hint mono">Keys: Q W E R / A S D F to play pads · Space to start/stop · Click the grid to program a beat</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
